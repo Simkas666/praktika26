@@ -1,0 +1,14 @@
+streamlit
+torch
+torchvision
+timm
+ultralytics
+opencv-python
+pandas
+numpy
+matplotlib
+Pillow
+openpyxl
+pyyaml
+tqdm
+

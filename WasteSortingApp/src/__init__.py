@@ -1,0 +1,2 @@
+"""WasteSortingApp source package."""
+
